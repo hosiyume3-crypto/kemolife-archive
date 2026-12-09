@@ -1,0 +1,394 @@
+{
+  "characters": [
+    {
+      "name": "フェリシー",
+      "species": "狐族",
+      "role": "格闘家・冒険者",
+      "origin": "シルヴァ",
+      "bio": "好奇心旺盛で元気いっぱい。勝負や冒険が大好きな、ケモライフの物語の案内役。",
+      "traits": "活発 / 素直 / 行動派",
+      "color": "#e6a34b",
+      "image": "images/felisie/main.png",
+      "gallery": [
+        "images/felisie/expressions/smile.png",
+        "images/felisie/outfits/casual.png",
+        "images/felisie/actions/work.png"
+      ]
+    },
+    {
+      "name": "ヴェルム",
+      "species": "黒狼族",
+      "role": "魔術師・魔術研究者",
+      "origin": "アイアン・ピーク",
+      "bio": "読書と魔術研究を好む、静かな雰囲気の黒狼族。ひとりの時間を大切にする。",
+      "traits": "寡黙 / 知的 / マイペース",
+      "color": "#66728f",
+      "image": "images/verum/main.png",
+      "gallery": [
+        "images/verum/expressions/smile.png",
+        "images/verum/outfits/casual.png",
+        "images/verum/actions/work.png"
+      ]
+    },
+    {
+      "name": "チッタ",
+      "species": "ネズミ獣人",
+      "role": "盗賊・トレジャーハンター",
+      "origin": "ポート・ルナ",
+      "bio": "お金と珍しい道具に目がない、抜け目のないトレジャーハンター。",
+      "traits": "商才 / 機転 / 欲張り",
+      "color": "#a88b78",
+      "image": "images/chitta/main.png",
+      "gallery": [
+        "images/chitta/expressions/smile.png",
+        "images/chitta/outfits/casual.png",
+        "images/chitta/actions/work.png"
+      ]
+    },
+    {
+      "name": "ミルフィ",
+      "species": "白兎系獣人",
+      "role": "ナース・ヒーラー",
+      "origin": "アウルム",
+      "bio": "白花の診療所で働く看護師。世話好きで、怪我人を放っておけない。",
+      "traits": "献身的 / 明るい / 面倒見がよい",
+      "color": "#e7b8c7",
+      "image": "images/milfi/main.png",
+      "gallery": [
+        "images/milfi/expressions/smile.png",
+        "images/milfi/outfits/casual.png",
+        "images/milfi/actions/work.png"
+      ]
+    },
+    {
+      "name": "ルナ",
+      "species": "黒毛の犬獣人",
+      "role": "王都正門の門番",
+      "origin": "アウルム",
+      "bio": "冷静沈着で几帳面な門番。妹のリナとともに王都の正門を守る。",
+      "traits": "寡黙 / 冷静 / 警戒心",
+      "color": "#56606c",
+      "image": "images/luna/main.png",
+      "gallery": [
+        "images/luna/expressions/smile.png",
+        "images/luna/outfits/casual.png",
+        "images/luna/actions/work.png"
+      ]
+    },
+    {
+      "name": "リナ",
+      "species": "白毛の犬獣人",
+      "role": "王都正門の門番",
+      "origin": "アウルム",
+      "bio": "ルナの妹。真面目で慎重、姉の意図を汲み取り補足することが得意。",
+      "traits": "真面目 / 穏やか / 慎重",
+      "color": "#c6cbd1",
+      "image": "images/rina/main.png",
+      "gallery": [
+        "images/rina/expressions/smile.png",
+        "images/rina/outfits/casual.png",
+        "images/rina/actions/work.png"
+      ]
+    },
+    {
+      "name": "ミルカ",
+      "species": "牛獣人",
+      "role": "農家",
+      "origin": "アウルム郊外",
+      "bio": "温厚で母性的な農家。自然と穏やかな日常を愛し、食事を振る舞うのが好き。",
+      "traits": "おっとり / 包容力 / 世話焼き",
+      "color": "#b98a68",
+      "image": "images/milka/main.png",
+      "gallery": [
+        "images/milka/expressions/smile.png",
+        "images/milka/outfits/casual.png",
+        "images/milka/actions/work.png"
+      ]
+    },
+    {
+      "name": "リゼリア",
+      "species": "月鹿族",
+      "role": "歌姫・舞踊家",
+      "origin": "シルヴァ",
+      "bio": "希少な月鹿族の歌姫。宿兼酒場「獅子の牙亭」で歌と舞を披露する。",
+      "traits": "優雅 / 繊細 / 芸術肌",
+      "color": "#9c8fc2",
+      "image": "images/rizeria/main.png",
+      "gallery": [
+        "images/rizeria/expressions/smile.png",
+        "images/rizeria/outfits/casual.png",
+        "images/rizeria/actions/work.png"
+      ]
+    },
+    {
+      "name": "リリィ",
+      "species": "コウモリ獣人",
+      "role": "夜間商人・珍品収集家",
+      "origin": "アウルム／夜行ストリート",
+      "bio": "夜ふかし商店を営む内向的な夜の商人。珍しい品物を集めている。",
+      "traits": "内気 / 夜行性 / 収集家",
+      "color": "#72638e",
+      "image": "images/lily/main.png",
+      "gallery": [
+        "images/lily/expressions/smile.png",
+        "images/lily/outfits/casual.png",
+        "images/lily/actions/work.png"
+      ]
+    },
+    {
+      "name": "セレネ",
+      "species": "狐族",
+      "role": "王立騎士団長",
+      "origin": "アウルム",
+      "bio": "穏やかな笑みを絶やさない王立騎士団の団長。表向きの余裕の裏に責任を抱える。",
+      "traits": "穏やか / 警戒深い / 有能",
+      "color": "#b99a69",
+      "image": "images/selene/main.png",
+      "gallery": [
+        "images/selene/expressions/smile.png",
+        "images/selene/outfits/casual.png",
+        "images/selene/actions/work.png"
+      ]
+    },
+    {
+      "name": "エルゼ",
+      "species": "ユキヒョウ族",
+      "role": "原初の徒・教主",
+      "origin": "シルヴァ",
+      "bio": "原初の徒を率いる教主。古代文明研究者としての知識を持ち、独自の信念を掲げる。",
+      "traits": "慈悲深い / 信念 / 指導者",
+      "color": "#a7b4c8",
+      "image": "images/elze/main.png",
+      "gallery": [
+        "images/elze/expressions/smile.png",
+        "images/elze/outfits/casual.png",
+        "images/elze/actions/work.png"
+      ]
+    },
+    {
+      "name": "ルシェリア",
+      "species": "猫族",
+      "role": "アウルム王国女王",
+      "origin": "アウルム",
+      "bio": "若き王国女王。王族としての誇りと、自分らしく生きたい気持ちを持つ。",
+      "traits": "気まぐれ / 誇り高い / 王族",
+      "color": "#c98dbb",
+      "image": "images/rusheria/main.png",
+      "gallery": [
+        "images/rusheria/expressions/smile.png",
+        "images/rusheria/outfits/casual.png",
+        "images/rusheria/actions/work.png"
+      ]
+    },
+    {
+      "name": "テイル",
+      "species": "虎獣人",
+      "role": "冒険者・武術家志望",
+      "origin": "アウルム周辺",
+      "bio": "嘘をつけず、人を疑うことを知らない超がつくほど真面目な虎獣人。語尾に「ッス」を付ける。",
+      "traits": "正直 / 努力家 / 武術",
+      "color": "#d28b3e",
+      "image": "images/tail/main.png",
+      "gallery": [
+        "images/tail/expressions/smile.png",
+        "images/tail/outfits/casual.png",
+        "images/tail/actions/work.png"
+      ]
+    },
+    {
+      "name": "ナジュラ・サハル",
+      "species": "砂猫族（黒猫系）",
+      "role": "旅商人・サハル商会代表",
+      "origin": "砂漠王国ザハラ",
+      "bio": "上品で穏やかな旅商人。隊商と幌馬車「砂月号」を率い、各地を巡る。",
+      "traits": "包容力 / 商才 / 好奇心",
+      "color": "#c5a45e",
+      "image": "images/najura/main.png",
+      "gallery": [
+        "images/najura/expressions/smile.png",
+        "images/najura/outfits/casual.png",
+        "images/najura/actions/work.png"
+      ]
+    },
+    {
+      "name": "エルネ",
+      "species": "未設定",
+      "role": "冒険者ギルド職員・受付",
+      "origin": "アウルム",
+      "bio": "冒険者ギルドの受付嬢。三人組の中で秩序を守る役割を担い、規則に厳しい完璧な管理役。",
+      "traits": "秩序重視 / 規則に厳しい / 管理役",
+      "color": "#7d9b8c",
+      "image": "images/guild_staff/members/elne.png",
+      "gallery": []
+    },
+    {
+      "name": "リゼット",
+      "species": "未設定",
+      "role": "冒険者ギルド職員・受付",
+      "origin": "アウルム",
+      "bio": "冒険者ギルドの受付嬢。親切で新人冒険者にも頼られる、人と人を繋ぐムードメーカー。",
+      "traits": "親切 / 面倒見 / ムードメーカー",
+      "color": "#8da99a",
+      "image": "images/guild_staff/members/risette.png",
+      "gallery": []
+    },
+    {
+      "name": "マルタ",
+      "species": "未設定",
+      "role": "冒険者ギルド職員",
+      "origin": "アウルム",
+      "bio": "冒険者ギルドの職員。気怠げな雰囲気ながら経験豊富で、情報収集や問題解決に長ける。",
+      "traits": "経験豊富 / 情報収集 / 問題解決",
+      "color": "#718b7e",
+      "image": "images/guild_staff/members/marta.png",
+      "gallery": []
+    },
+    {
+      "name": "ベルナ",
+      "species": "熊獣人（ヒグマ系）",
+      "role": "宿屋兼酒場「獅子の牙亭」メイド兼給仕係",
+      "origin": "アイアン・ピーク近郊",
+      "bio": "宿屋兼酒場「獅子の牙亭」で働くメイド兼給仕係。",
+      "traits": "接客 / 宿屋 / 酒場",
+      "color": "#a68b72",
+      "image": "images/aurum_residents/members/berna.png",
+      "gallery": []
+    },
+    {
+      "name": "メリィ・ウール",
+      "species": "羊獣人",
+      "role": "仕立て屋「糸紡ぎの針」店主",
+      "origin": "アウルム",
+      "bio": "穏やかで礼儀正しく几帳面な仕立て屋。獣耳や尻尾に合わせた衣服設計や羊毛加工を得意とする。",
+      "traits": "穏やか / 礼儀正しい / 几帳面",
+      "color": "#c9b4a0",
+      "image": "images/aurum_residents/members/merry.png",
+      "gallery": []
+    },
+    {
+      "name": "ヴァルカ・アイゼン",
+      "species": "未設定",
+      "role": "鍛冶工房「黒鉄の牙」鍛冶師・武器職人",
+      "origin": "アウルム",
+      "bio": "合理主義で完璧主義。無愛想だが責任感が強く、武器や防具の製造・修理・改良に優れる。",
+      "traits": "合理主義 / 完璧主義 / 職人気質",
+      "color": "#8d9693",
+      "image": "images/aurum_residents/members/blacksmith.png",
+      "gallery": []
+    }
+  ],
+  "world": {
+    "regions": [
+      {
+        "name": "王都アウルム",
+        "sub": "黄金の都",
+        "desc": "高台に築かれた城塞都市。白い石造りの街並みと尖塔、王城を中心に、冒険者ギルドや王立施設、市場が集まる。",
+        "features": "アウルム王城 / 冒険者ギルド / 王立図書館 / 王立学院 / 白花の診療所"
+      },
+      {
+        "name": "交易港ポート・ルナ",
+        "sub": "海と交易の街",
+        "desc": "海に面した活気ある商業都市。世界各地の香辛料、海産物、珍しい魔導具が集まる交易の要衝。",
+        "features": "港湾市場 / 海路交易 / 異国の品々"
+      },
+      {
+        "name": "静寂の森シルヴァ",
+        "sub": "精霊の森",
+        "desc": "巨大樹が立ち並ぶ森林地帯。狐族や兎族の集落、薬草文化、魔法の源泉とされる精霊の泉がある。",
+        "features": "精霊の泉 / 薬草採取 / 原初の徒の拠点"
+      },
+      {
+        "name": "アイアン・ピーク",
+        "sub": "鉄嶺",
+        "desc": "熊族や狼族が暮らす険しい山岳地帯。鍛冶技術に優れ、良質な金属加工品や武器で知られる。",
+        "features": "鉱山 / 鍛冶工房 / 山岳集落"
+      },
+      {
+        "name": "砂漠王国ザハラ",
+        "sub": "黄金砂丘の王国",
+        "desc": "フェルディア南方の乾燥地帯。王家や大商会、隊商が影響力を持ち、交易・採掘・香油・織物・硝子細工が盛ん。",
+        "features": "オアシス / 大市場 / 隊商宿 / 砂月号"
+      }
+    ],
+    "factions": [
+      {
+        "name": "冒険者ギルド",
+        "desc": "依頼の受付・管理、魔物討伐、護衛、採取、調査などを担う組織。ランク制度によって依頼の受注範囲が管理される。"
+      },
+      {
+        "name": "王立騎士団",
+        "desc": "王都と王国の秩序を守る武力組織。王都の門衛や巡回、要人警護などを担う。"
+      },
+      {
+        "name": "原初の徒",
+        "desc": "人間を原初にして至高の存在と信じる宗教組織。シルヴァの大森林奥深くに拠点を持ち、各地に信徒や協力者がいる。"
+      },
+      {
+        "name": "サハル商会",
+        "desc": "ザハラを拠点とする中規模商会。信用と堅実な経営を重視し、香油・織物・宝石・希少素材などを扱う。代表はナジュラ・サハル。"
+      }
+    ],
+    "customs": [
+      {
+        "name": "挨拶と匂い",
+        "desc": "初対面では互いの匂いを確かめたり、額を合わせたりする挨拶が伝統として残る。"
+      },
+      {
+        "name": "尻尾と耳",
+        "desc": "耳や尻尾は感情を表す大切な身体部位。特に尻尾の付け根は無防備で敏感なため、許可なく触れるのは失礼とされる。"
+      },
+      {
+        "name": "なでなでの名残",
+        "desc": "遠い祖先が人間に保護されていたという伝承があり、優しく撫でられる行為に安心感を覚える本能的な名残がある。"
+      }
+    ],
+    "goods": [
+      {
+        "name": "黄金砂晶",
+        "desc": "日光や熱を蓄える金色の結晶。照明や魔導具に利用される。"
+      },
+      {
+        "name": "月雫草",
+        "desc": "夜に淡く光る植物。薬や回復薬、香油の原料。"
+      },
+      {
+        "name": "砂竜の鱗",
+        "desc": "軽く丈夫で耐熱性に優れ、防具や盾に加工される。"
+      },
+      {
+        "name": "紅炎石",
+        "desc": "熱を蓄える赤い鉱石。炉や暖房、火属性魔法に使われる。"
+      },
+      {
+        "name": "星屑砂",
+        "desc": "微細な魔晶を含む砂。魔法陣や精密魔導具の素材。"
+      },
+      {
+        "name": "砂海の雫",
+        "desc": "古代遺跡や地下水脈から得られる青い液状結晶。水と魔力を蓄える。"
+      }
+    ],
+    "relations": [
+      {
+        "name": "対立の構図",
+        "desc": "王都アウルムを中心とする王国側と、原初の徒は、人間をめぐる思想と世界のあり方を巡って対立している。"
+      },
+      {
+        "name": "アウルム側の立場",
+        "desc": "アウルムは多種族の共存と現在の社会秩序を重視し、王立騎士団や冒険者ギルドを通じて各地の安全と秩序を守ろうとしている。"
+      },
+      {
+        "name": "原初の徒の思想",
+        "desc": "原初の徒は人間を原初にして至高の存在と信じる組織。独自の信仰と価値観を広め、アウルム側の社会理念とは相容れない立場を取る。"
+      },
+      {
+        "name": "各地への影響",
+        "desc": "両者の対立は王都だけに留まらず、森や街道、各地の集落にも影響を及ぼす。住民や冒険者は、依頼や交易、安全確保を通じてその余波に直面することがある。"
+      },
+      {
+        "name": "対立と個人",
+        "desc": "組織同士の対立が、所属する者すべての考えや行動を同じにするわけではない。信念や事情は個人によって異なり、対話や協力の余地も残されている。"
+      }
+    ]
+  }
+}
